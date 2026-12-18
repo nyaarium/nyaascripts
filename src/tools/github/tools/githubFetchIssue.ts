@@ -232,6 +232,7 @@ Optional path to write JSON output. If provided, returns path info instead of fu
 
 export const githubFetchIssue = {
 	name: "githubFetchIssue",
+	readOnly: true,
 	title: "github-fetch-issue",
 	description: `
 Fetch GitHub issues.

@@ -102,6 +102,7 @@ Max number of runs to return.
 
 export const githubFetchWorkflowRuns = {
 	name: "githubFetchWorkflowRuns",
+	readOnly: true,
 	title: "github-fetch-workflow-runs",
 	description: `
 List GitHub Actions workflow runs filtered by branch.

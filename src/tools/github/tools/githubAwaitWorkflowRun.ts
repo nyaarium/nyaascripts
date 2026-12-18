@@ -53,6 +53,7 @@ Maximum seconds to wait before timing out (default 1800 = 30min).
 
 export const githubAwaitWorkflowRun = {
 	name: "githubAwaitWorkflowRun",
+	readOnly: true,
 	title: "github-await-workflow-run",
 	description: `
 Poll a GitHub Actions workflow run until it completes (success or failure).

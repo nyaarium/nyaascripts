@@ -37,6 +37,7 @@ If true, report what would be posted without actually posting.
 
 export const githubPrComment = {
 	name: "githubPrComment",
+	readOnly: false,
 	title: "github-pr-comment",
 	description: `
 Post a comment on a GitHub pull request.

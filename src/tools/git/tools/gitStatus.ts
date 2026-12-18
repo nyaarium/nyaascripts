@@ -114,6 +114,7 @@ const schema = z.object({
 
 export const gitStatus = {
 	name: "gitStatus",
+	readOnly: true,
 	title: "git-status",
 	description: `
 Get the working tree status of the local git repository.

@@ -254,6 +254,7 @@ function nodeToStructured(node: FileNode): object {
 const toolDefinitions = {
 	treeMd: {
 		name: "treeMd",
+		readOnly: true,
 		title: "tree-md",
 		description: `
 Render a directory or Markdown file tree.

@@ -131,6 +131,7 @@ If true, report what would happen without executing.
 
 export const gitPushNewBranch = {
 	name: "gitPushNewBranch",
+	readOnly: false,
 	title: "git-push-new-branch",
 	description: `
 Move commits from main to a new branch and optionally create a PR.

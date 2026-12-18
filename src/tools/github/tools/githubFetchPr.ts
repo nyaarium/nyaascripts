@@ -226,6 +226,7 @@ If provided, returns path info instead of full data.
 
 export const githubFetchPr = {
 	name: "githubFetchPr",
+	readOnly: true,
 	title: "github-fetch-pr",
 	description: `
 Fetch a single GitHub pull request by id.

@@ -35,6 +35,7 @@ If provided, returns path info instead of full data.
 
 export const githubFetchCommit = {
 	name: "githubFetchCommit",
+	readOnly: true,
 	title: "github-fetch-commit",
 	description: `
 Fetch GitHub commit data.

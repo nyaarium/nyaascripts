@@ -34,6 +34,7 @@ Branch name to switch to (local or remote tracking).
 
 export const gitSwitchBranch = {
 	name: "gitSwitchBranch",
+	readOnly: false,
 	title: "git-switch-branch",
 	description: `
 Switch the local working tree to an existing branch (local or remote tracking).

@@ -80,6 +80,7 @@ If true, report what would be created without actually creating.
 
 export const githubCreateIssue = {
 	name: "githubCreateIssue",
+	readOnly: false,
 	title: "github-create-issue",
 	description: `
 Create a new GitHub issue with optional labels and assignees.

@@ -133,6 +133,7 @@ const schema = z.object({
 
 export const gitPull = {
 	name: "gitPull",
+	readOnly: false,
 	title: "git-pull",
 	description: `
 Pull changes from the remote for the current branch.

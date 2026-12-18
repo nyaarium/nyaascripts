@@ -99,6 +99,7 @@ const schema = z.object({
 
 export const gitFetch = {
 	name: "gitFetch",
+	readOnly: false,
 	title: "git-fetch",
 	description: `
 Fetch from remote and prune deleted remote-tracking references.

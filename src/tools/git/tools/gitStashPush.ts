@@ -45,6 +45,7 @@ Must not collide with an existing stash name.
 
 export const gitStashPush = {
 	name: "gitStashPush",
+	readOnly: false,
 	title: "git-stash-push",
 	description: `
 Stash working tree changes with a required name.

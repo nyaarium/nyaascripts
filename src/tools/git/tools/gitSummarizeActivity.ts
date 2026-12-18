@@ -56,6 +56,7 @@ If omitted, includes all authors.
 
 export const gitSummarizeActivity = {
 	name: "gitSummarizeActivity",
+	readOnly: true,
 	title: "git-summarize-activity",
 	description: `
 Fetch git log for a time period and summarize contributions using an LLM.

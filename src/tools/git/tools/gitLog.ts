@@ -127,6 +127,7 @@ If provided, returns path info instead of full data.
 
 export const gitLog = {
 	name: "gitLog",
+	readOnly: true,
 	title: "git-log",
 	description: `
 Fetch structured git log data.

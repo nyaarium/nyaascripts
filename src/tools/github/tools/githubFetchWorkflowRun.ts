@@ -132,6 +132,7 @@ Must match a job name from the run.
 
 export const githubFetchWorkflowRun = {
 	name: "githubFetchWorkflowRun",
+	readOnly: true,
 	title: "github-fetch-workflow-run",
 	description: `
 Fetch details for a single GitHub Actions workflow run, including job breakdown with steps.

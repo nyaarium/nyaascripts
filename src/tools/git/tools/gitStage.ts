@@ -79,6 +79,7 @@ If true, report what would be staged/unstaged without actually doing it.
 
 export const gitStage = {
 	name: "gitStage",
+	readOnly: false,
 	title: "git-stage",
 	description: `
 Stage or unstage files in the local git repository.

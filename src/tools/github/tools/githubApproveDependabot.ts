@@ -77,6 +77,7 @@ If true, report what would be approved without actually approving.
 
 export const githubApproveDependabot = {
 	name: "githubApproveDependabot",
+	readOnly: false,
 	title: "github-approve-dependabot",
 	description: `
 Batch-approve open Dependabot pull requests.

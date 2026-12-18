@@ -88,6 +88,7 @@ If true, report what would be committed without doing it.
 
 export const gitCommit = {
 	name: "gitCommit",
+	readOnly: false,
 	title: "git-commit",
 	description: `
 Create a git commit with the currently staged files.

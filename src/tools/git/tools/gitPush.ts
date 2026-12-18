@@ -38,6 +38,7 @@ If true, report what would be pushed without doing it.
 
 export const gitPush = {
 	name: "gitPush",
+	readOnly: false,
 	title: "git-push",
 	description: `
 Push commits on the current branch to the remote.

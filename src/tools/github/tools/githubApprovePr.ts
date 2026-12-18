@@ -53,6 +53,7 @@ If true, report what would be done without actually approving or merging.
 
 export const githubApprovePr = {
 	name: "githubApprovePr",
+	readOnly: false,
 	title: "github-approve-pr",
 	description: `
 Approve and optionally merge GitHub pull requests.

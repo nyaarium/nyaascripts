@@ -74,6 +74,7 @@ If true, report what would be deleted without actually deleting.
 
 export const gitCleanupBranches = {
 	name: "gitCleanupBranches",
+	readOnly: false,
 	title: "git-cleanup-branches",
 	description: `
 Fetch/prune remote refs and delete local branches that are safely removable (merged, gone remote, no unpushed work).

@@ -67,6 +67,7 @@ function formatMessage(msg: gmail_v1.Schema$Message, preferHtml = false) {
 
 export const gmailSearch = {
 	name: "gmailSearch",
+	readOnly: true,
 	title: "gmail-search",
 	description: `
 Search Gmail using Gmail search syntax.
@@ -155,6 +156,7 @@ Page token from a previous search result to fetch the next page.
 
 export const gmailFetchMessages = {
 	name: "gmailFetchMessages",
+	readOnly: true,
 	title: "gmail-fetch-messages",
 	description: `
 Fetch full email content by message ids.

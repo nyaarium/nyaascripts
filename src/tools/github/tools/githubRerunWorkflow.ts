@@ -38,6 +38,7 @@ If true, report what would be done without actually re-running.
 
 export const githubRerunWorkflow = {
 	name: "githubRerunWorkflow",
+	readOnly: false,
 	title: "github-rerun-workflow",
 	description: `
 Re-run a GitHub Actions workflow run.

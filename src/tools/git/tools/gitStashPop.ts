@@ -43,6 +43,7 @@ The name of the stash to pop.
 
 export const gitStashPop = {
 	name: "gitStashPop",
+	readOnly: false,
 	title: "git-stash-pop",
 	description: `
 Pop a stash by its name.

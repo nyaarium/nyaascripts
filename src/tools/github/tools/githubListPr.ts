@@ -151,6 +151,7 @@ Optional path to write JSON output. If provided, returns path info instead of fu
 
 export const githubListPr = {
 	name: "githubListPr",
+	readOnly: true,
 	title: "github-list-pr",
 	description: `
 Brief listing of GitHub pull requests.

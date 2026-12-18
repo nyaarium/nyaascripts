@@ -119,6 +119,7 @@ If true, report what would be changed without actually changing.
 
 export const githubUpdateIssue = {
 	name: "githubUpdateIssue",
+	readOnly: false,
 	title: "github-update-issue",
 	description: `
 Update a GitHub issue: close/reopen, change title/body, add/remove labels, change assignees.
